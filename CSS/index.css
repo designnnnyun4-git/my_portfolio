@@ -169,10 +169,12 @@
         width: 200px;
         height: 200px;
     }
+    .top_section_language1 {
+        left: 46%;
+    }
     .top_section_language1 h1 {
         font-size: 24vw;
         line-height: 1;
-        left: 46%;
     }
     .lastname {
         margin-left: 70px;
